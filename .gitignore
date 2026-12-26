@@ -1,0 +1,28 @@
+﻿# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Private datasets
+data/raw/
+data/processed/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+data/creditcard.csv
+results/shap/individual/
+src/explainability_old

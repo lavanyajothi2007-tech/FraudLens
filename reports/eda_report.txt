@@ -1,0 +1,22 @@
+FRAUDLENS - DATASET ANALYSIS REPORT
+Dataset: European Credit Card Fraud Detection
+Total Transactions: 284807
+Total Features: 30
+Target Column: Class
+Missing Values: 0
+CLASS DISTRIBUTION
+Genuine: 284315 (99.827251%)
+Fraud: 492 (0.172749%)
+TRANSACTION AMOUNT
+Average Genuine Amount: 88.29
+Average Fraud Amount: 122.21
+TOP CORRELATED FEATURES
+V17: -0.3265
+V14: -0.3025
+V12: -0.2606
+V10: -0.2169
+V16: -0.1965
+EDA CONCLUSION
+The dataset contains severe class imbalance.
+Accuracy alone is insufficient for evaluating fraud detection.
+Precision, Recall, F1-score and PR-AUC will be considered.

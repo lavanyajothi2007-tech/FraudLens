@@ -1,0 +1,2 @@
+Timestamp,Reference_Rows,Current_Rows,Total_Features,Stable_Features,Warning_Features,Critical_Features,Statistically_Drifted_Features,Maximum_PSI,Average_PSI,Minimum_PSI
+2026-12-26T10:44:22+00:00,226980,56746,30,30,0,0,3,0.00047214020017027474,0.00021771252130349658,6.785772777786152e-05
