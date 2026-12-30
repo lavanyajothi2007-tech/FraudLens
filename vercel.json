@@ -1,8 +1,8 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "functions": {
-    "src/api/main.py": {
-      "excludeFiles": "{app.py,notebooks/**,reports/**,results/**,requirements.txt,requirements-api.txt,src/api/test_api.py,src/explainability/**,src/logistic_regression.py,src/models/**,src/monitoring/**,src/preprocessing/**,models/logistic_regression.pkl,models/random_forest.pkl}"
-    }
-  }
+﻿{
+    "$schema":  "https://openapi.vercel.sh/vercel.json",
+    "functions":  {
+                      "src/api/main.py":  {
+                                              "excludeFiles":  "{app.py,notebooks/**,results/**,requirements*.txt,src/explainability/**,src/models/**,src/monitoring/**,src/preprocessing/**,models/*regression.pkl,models/random_forest.pkl}"
+                                          }
+                  }
 }
