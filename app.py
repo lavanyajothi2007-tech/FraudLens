@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 
 import requests
 import joblib
@@ -14,8 +15,17 @@ import plotly.graph_objects as go
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-API_URL = "http://127.0.0.1:8000/predict"
 
+try:
+    API_BASE_URL = st.secrets["API_BASE_URL"]
+except (st.errors.StreamlitSecretNotFoundError, KeyError):
+    API_BASE_URL = os.getenv(
+        "API_BASE_URL",
+        "http://127.0.0.1:8001"
+    )
+
+API_BASE_URL = API_BASE_URL.rstrip("/")
+API_URL = f"{API_BASE_URL}/predict"
 st.set_page_config(
     page_title="FraudLens | Fraud Detection",
     page_icon="🛡️",
@@ -975,11 +985,11 @@ elif page == "Explainability":
             )
 
             x_test_path = project_path(
-                "data/processed/X_test.csv"
+                "data/deployment/X_test_sample.csv"
             )
 
             y_test_path = project_path(
-                "data/processed/y_test.csv"
+                "data/deployment/y_test_sample.csv"
             )
 
             if not model_path.exists():

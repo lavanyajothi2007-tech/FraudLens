@@ -37,3 +37,5 @@ data/processed/*
 data/processed/*
 !data/processed/scaler.pkl
 !data/processed/scale_columns.pkl
+.vercel
+.env*
